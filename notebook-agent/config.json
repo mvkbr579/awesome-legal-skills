@@ -1,0 +1,30 @@
+{
+  "budget_pix_brl": 3000.0,
+  "cep": "90630-080",
+  "deadline": "2026-12-26",
+  "min_ram_gb": 16,
+  "min_ssd_gb": 512,
+  "min_screen_in": 14.0,
+  "allow_amd_equivalent": true,
+  "allow_refurbished": true,
+  "require_usbc": true,
+  "require_upgradable": true,
+  "require_abnt2": true,
+  "queries": [
+    "notebook i5 16gb 512gb ssd 14",
+    "notebook latitude i5 16gb 512gb",
+    "notebook thinkpad i5 16gb 512gb",
+    "notebook ideapad slim 3 i5 16gb 512gb",
+    "notebook elitebook i5 16gb 512gb",
+    "notebook ryzen 5 16gb 512gb ssd 14"
+  ],
+  "sites": ["mercadolivre", "amazon", "magalu", "kabum", "zoom", "buscape", "lenovo", "dell"],
+  "coupons": [
+    {"store": "*", "code": "EXEMPLO-PREENCHA", "type": "percent", "value": 0, "verified": false,
+     "note": "Preencha com cupons reais e marque verified=true so depois de testar no carrinho."}
+  ],
+  "oab_discounts": [
+    {"store": "dell", "type": "fixed", "value": 0, "verified": false,
+     "note": "Antigo Clube de Servicos da OAB citava ate R$ 500 na Dell (informacao antiga). Confirme com a CAARS: (51) 3287-7492 / convenios@caars.org.br"}
+  ]
+}
